@@ -10,6 +10,15 @@ no game data you can play; you need your own dump of the Japanese game.
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/01-dialogue.png" alt="Dialogue" width="49%">
+  <img src="docs/screenshots/02-character-profile.png" alt="Character profile" width="49%">
+  <img src="docs/screenshots/03-card-duel.png" alt="Card duel" width="49%">
+  <img src="docs/screenshots/04-board.png" alt="Board" width="49%">
+</p>
+
 ## What's here
 
 | Path | What it is |
